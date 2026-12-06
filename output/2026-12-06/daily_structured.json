@@ -1,0 +1,85 @@
+{
+  "trends": [
+    "全球新能源汽车产业链加速本土化布局，美国本土LFP电池量产与欧洲补贴对原产地规则的收紧凸显供应链地缘政治博弈。",
+    "车企与科技巨头加速跨界融合，从人形机器人到智能眼镜与车机系统的联动，智能网态边界不断外延。",
+    "传统与新兴车企在中美等主要市场面临差异化竞争，价格战、政策合规与技术路线调整成为常态。"
+  ],
+  "新能源": [
+    {
+      "title": "Buick hybrid minivan gets 738 hp, 250 mile electric-only range",
+      "summary": "别克推出全新插电混动MPV，拥有738马力及250英里纯电续航能力。",
+      "link": ""
+    },
+    {
+      "title": "Samsung SDI ships its first US-made LFP batteries from its Stellantis plant",
+      "summary": "三星SDI位于Stellantis工厂的美国本土首批LFP电池正式出货。",
+      "link": "https://electrek.co/2026/12/04/samsung-sdi-ships-its-first-us-made-lfp-batteries-from-its-stellantis-plant/"
+    },
+    {
+      "title": "Top 10 EV price drops since the tax credit ended: Hyundai IONIQ 5 leads",
+      "summary": "美国电动车税收抵免政策结束后，现代IONIQ 5等车型大幅降价以维持市场竞争力。",
+      "link": ""
+    },
+    {
+      "title": "BMW’s Cheapest i3 In China Has A Battery Europe Doesn’t Get",
+      "summary": "华晨宝马i3在中国市场配备了欧洲版本所没有的77-kWh LFP电池，主打高性价比。",
+      "link": "https://insideevs.com/news/817531/bmw-i3l-base-lfp-china/"
+    },
+    {
+      "title": "The Renault 5 EV Is Built In France. It May Not Count As ‘Made In Europe’",
+      "summary": "欧盟拟议中的补贴新规对零部件来源提出严格要求，法国制造的雷诺5电动车可能面临原产地资格挑战。",
+      "link": "https://insideevs.com/news/817667/eu-made-evs-new-rules/"
+    }
+  ],
+  "智能驾驶": [
+    {
+      "title": "Ford’s BlueCruise Driving Assist System Hits 1 Billion Hands-Free Miles",
+      "summary": "福特汽车的BlueCruise驾驶辅助系统累计无干预行驶里程突破10亿英里。",
+      "link": "https://insideevs.com/news/817616/ford-bluecruise-1-billion-miles-hands-free/"
+    },
+    {
+      "title": "Tesla Will Sell 'A Few' Cybercabs This Month, Elon Musk Says",
+      "summary": "马斯克表示特斯拉本月将交付少量Cybercab，但个人拥有的自动驾驶软件仍在持续完善中。",
+      "link": "https://insideevs.com/news/817725/tesla-cybercab-a-few-sales-this-month/"
+    },
+    {
+      "title": "Mercedes And Meta Want To Make Smart Glasses Work With Your Car",
+      "summary": "梅赛德斯-奔驰与Meta合作，计划将导航和通话等功能无缝接入智能眼镜。",
+      "link": "https://insideevs.com/news/817571/mercedes-benz-meta-glasses-partnership/"
+    },
+    {
+      "title": "Musk Hints At CarPlay-Like Phone Projection For Teslas",
+      "summary": "马斯克暗示特斯拉正在研发车机屏幕镜像功能，或将支持类似CarPlay的手机投屏。",
+      "link": "https://insideevs.com/news/817848/tesla-carplay-screen-mirroring-feature/"
+    },
+    {
+      "title": "Some Guy In Denver Has Been Egging Waymo's Robotaxis For Months",
+      "summary": "丹佛市发生多起Waymo自动驾驶出租车遭连续恶意袭击事件，暴露公众对Robotaxi的局部阻力。",
+      "link": "https://insideevs.com/news/817680/waymo-eggs-denver-colorado-police/"
+    }
+  ],
+  "政策法规": [
+    {
+      "title": "America Is Getting Closer To Banning Chinese Cars Until At Least 2042",
+      "summary": "美国国会两党法案将对中国汽车实施长期限制，拟考虑禁令持续至2042年。",
+      "link": "https://insideevs.com/news/817701/chinese-car-ban-vote-us/"
+    },
+    {
+      "title": "Why NYC is trying to ban street-legal e-bikes",
+      "summary": "纽约市考虑出台新规试图禁止路权合法的电单车，引发城市微出行争议。",
+      "link": "https://electrek.co/2026/12/05/why-nyc-is-trying-to-ban-street-legal-e-bikes/"
+    }
+  ],
+  "国际车企": [
+    {
+      "title": "Xpeng puts a bullish price on its consumer humanoid robots",
+      "summary": "小鹏汽车为其消费级人形机器人制定了进取的价格策略。",
+      "link": "https://electrek.co/2026/12/05/xpeng-puts-a-bullish-price-on-its-consumer-humanoid-robots/"
+    },
+    {
+      "title": "Honda Axed Its Wild-Looking 0-Series SUV In The U.S. Now It’s On Sale In India",
+      "summary": "本田取消了美国市场的0系列前卫SUV计划，转而针对印度市场推出起售价极低的电池租赁版车型。",
+      "link": "https://insideevs.com/news/817563/honda-india-alpha-launch-ev/"
+    }
+  ]
+}
